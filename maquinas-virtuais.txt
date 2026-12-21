@@ -1,0 +1,5 @@
+VirtualBox - Maquinas Virtuais
+
+uname -r - Mostra a versão do Kernel Linux.
+lsblk - Mostra discos e despositivos de armazenamento.
+df -ht - Mostra espaço utilizado e desponível nos sistemas de ficheiros.

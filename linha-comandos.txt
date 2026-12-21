@@ -1,0 +1,5 @@
+Guia de Comandos - Ficha 1
+
+pwd - Mostrar o caminho da pasta atual.
+ls - Lista od ficheiros e pastas.
+cp - Copia ficheiros ou pastas.

@@ -1,0 +1,3 @@
+git status - mostra o estado do ficheiro
+git add - prepara as alterações para o commit
+git commit - regista as alteracoes no historico

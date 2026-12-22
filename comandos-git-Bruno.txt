@@ -5,3 +5,5 @@ Sincronizar com o GitHub
 git remote -v — mostra os repositórios remotos associados ao projeto (ex: origin) juntamente com os seus links de acesso (fetch e push).
 
 git remote add origin <url> — liga a pasta local a um repositório no GitHub.
+
+git commit --amend — ajusta o último commit (ou mensagem).

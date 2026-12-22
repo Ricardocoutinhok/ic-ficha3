@@ -1,0 +1,7 @@
+git log --oneline --graph — mostra o histórico resumido em árvore.
+
+Sincronizar com o GitHub
+
+git remote -v — mostra os repositórios remotos associados ao projeto (ex: origin) juntamente com os seus links de acesso (fetch e push).
+
+git remote add origin <url> — liga a pasta local a um repositório no GitHub.
